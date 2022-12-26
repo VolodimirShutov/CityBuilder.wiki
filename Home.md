@@ -1,1 +1,1 @@
-Welcome to the CityBuilder wiki!
+Home Page
